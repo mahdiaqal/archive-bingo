@@ -1,0 +1,25 @@
+{
+  "rules": [
+    "A completed repair restored a broken bicycle to working order.",
+    "Someone successfully germinated a seed.",
+    "A rain gauge was measured after measurable rainfall.",
+    "A library loan was returned.",
+    "A bird's arrival was recorded at the observation post.",
+    "A completed ceramic object was fired in a kiln.",
+    "An underground water leak was found and stopped.",
+    "A lost key was recovered.",
+    "A public clock was reset to the correct time."
+  ],
+  "passages": [
+    "The bicycle's chain had snapped. We fitted a replacement, and the owner pedaled the bicycle home.",
+    "We planted a bean in a clear jar. By Friday a root had broken through the seed coat.",
+    "After the overnight shower, we read seven millimeters of collected water on the rain gauge.",
+    "I handed my borrowed atlas to the librarian, who checked it back in.",
+    "At dawn a robin landed on the observation post. Mira logged the sighting.",
+    "The clay bowl came out of the kiln fully fired.",
+    "Crews traced the leaking buried pipe and installed a sleeve. The flow stopped.",
+    "The missing key turned up under a paving stone and was returned to its owner.",
+    "The square's clock was fifteen minutes slow. The caretaker set it to match the time signal.",
+    "I took a bicycle to the shop to book a repair for next Tuesday. The wheel was still broken when I left."
+  ]
+}
