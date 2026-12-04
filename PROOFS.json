@@ -1,0 +1,220 @@
+{
+  "network": "StudioNet",
+  "source_commit": "bd2f8474d51c9aa0dc40d3f323f92d44d929ed3b",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x8fc3D7451C0B02E7817186c7246d409f9e1D748E",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "mahdiaqal/archive-bingo/bd2f8474d51c9aa0dc40d3f323f92d44d929ed3b/fixtures/field-notes.json",
+        "8ed96a082f87c9b7b8c8f3b2dad11743bf88d139f329a5f99394927a3b915bff"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x52ec4eb0aa4aebea3cb1312aee3bded795e38f88fe1119b7178a4d26588b2c98",
+      "receipt": {
+        "hash": "0x52ec4eb0aa4aebea3cb1312aee3bded795e38f88fe1119b7178a4d26588b2c98",
+        "address": "0xac13F7b6a3f50F53368fa968FD2cF54F04b805CE",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "mixed-play",
+      "signer": "0x8fc3D7451C0B02E7817186c7246d409f9e1D748E",
+      "nonce": "0x1",
+      "functionName": "play",
+      "args": [
+        "[[0,9],[1,1]]"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xe46b3d80072591cdc183d9e6d96438d35564aafd9103cd99477514ee49d5a9c0",
+      "receipt": {
+        "hash": "0xe46b3d80072591cdc183d9e6d96438d35564aafd9103cd99477514ee49d5a9c0",
+        "address": "0xac13F7b6a3f50F53368fa968FD2cF54F04b805CE",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "open-row",
+      "signer": "0x8fc3D7451C0B02E7817186c7246d409f9e1D748E",
+      "nonce": "0x2",
+      "functionName": "play",
+      "args": [
+        "[[0,0],[1,1]]"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x4316f95a66ccf42ae760d579870d750dd7fa369d64faa8fc5220c1b5096404fb",
+      "receipt": {
+        "hash": "0x4316f95a66ccf42ae760d579870d750dd7fa369d64faa8fc5220c1b5096404fb",
+        "address": "0xac13F7b6a3f50F53368fa968FD2cF54F04b805CE",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "finish-row",
+      "signer": "0xb119B3C2de69392096977e5573C0c95ca6EaDc5F",
+      "nonce": "0x0",
+      "functionName": "play",
+      "args": [
+        "[[2,2]]"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x8c806d8c4f3f3b86ddf5f6baa60a9f00598a7c7ca5985fa3760572e3eda811f2",
+      "receipt": {
+        "hash": "0x8c806d8c4f3f3b86ddf5f6baa60a9f00598a7c7ca5985fa3760572e3eda811f2",
+        "address": "0xac13F7b6a3f50F53368fa968FD2cF54F04b805CE",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "plays": {
+    "mixed-play": {
+      "labels": [
+        "UNSUPPORTED",
+        "SUPPORTED"
+      ],
+      "new_lines": [],
+      "pairs": [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "8ed96a082f87c9b7b8c8f3b2dad11743bf88d139f329a5f99394927a3b915bff",
+      "status": "REJECTED"
+    },
+    "open-row": {
+      "labels": [
+        "SUPPORTED",
+        "SUPPORTED"
+      ],
+      "new_lines": [],
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "8ed96a082f87c9b7b8c8f3b2dad11743bf88d139f329a5f99394927a3b915bff",
+      "status": "MARKED"
+    },
+    "finish-row": {
+      "labels": [
+        "SUPPORTED"
+      ],
+      "new_lines": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "pairs": [
+        [
+          2,
+          2
+        ]
+      ],
+      "sha256": "8ed96a082f87c9b7b8c8f3b2dad11743bf88d139f329a5f99394927a3b915bff",
+      "status": "MARKED"
+    }
+  },
+  "test_faucets": [
+    {
+      "address": "0x8fc3D7451C0B02E7817186c7246d409f9e1D748E",
+      "verified_balance_wei": "10000000000000000"
+    },
+    {
+      "address": "0xb119B3C2de69392096977e5573C0c95ca6EaDc5F",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0xac13F7b6a3f50F53368fa968FD2cF54F04b805CE",
+  "source": {
+    "address": "0xac13F7b6a3f50F53368fa968FD2cF54F04b805CE",
+    "source_match": true,
+    "sha256": "34abe145bf5cd68d544e3f40363ce2a620f60b803750cb2b89f29c8344df1944"
+  },
+  "rejected_board": {
+    "claims": [],
+    "first_bingo": "",
+    "lines": [],
+    "mask": 0,
+    "sha256": "8ed96a082f87c9b7b8c8f3b2dad11743bf88d139f329a5f99394927a3b915bff",
+    "url": "https://raw.githubusercontent.com/mahdiaqal/archive-bingo/bd2f8474d51c9aa0dc40d3f323f92d44d929ed3b/fixtures/field-notes.json"
+  },
+  "board": {
+    "claims": [
+      {
+        "criterion": "A completed repair restored a broken bicycle to working order.",
+        "passage": 0,
+        "player": "0x8fc3d7451c0b02e7817186c7246d409f9e1d748e",
+        "square": 0,
+        "text": "The bicycle's chain had snapped. We fitted a replacement, and the owner pedaled the bicycle home."
+      },
+      {
+        "criterion": "Someone successfully germinated a seed.",
+        "passage": 1,
+        "player": "0x8fc3d7451c0b02e7817186c7246d409f9e1d748e",
+        "square": 1,
+        "text": "We planted a bean in a clear jar. By Friday a root had broken through the seed coat."
+      },
+      {
+        "criterion": "A rain gauge was measured after measurable rainfall.",
+        "passage": 2,
+        "player": "0xb119b3c2de69392096977e5573c0c95ca6eadc5f",
+        "square": 2,
+        "text": "After the overnight shower, we read seven millimeters of collected water on the rain gauge."
+      }
+    ],
+    "first_bingo": "0xb119b3c2de69392096977e5573c0c95ca6eadc5f",
+    "lines": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "mask": 7,
+    "sha256": "8ed96a082f87c9b7b8c8f3b2dad11743bf88d139f329a5f99394927a3b915bff",
+    "url": "https://raw.githubusercontent.com/mahdiaqal/archive-bingo/bd2f8474d51c9aa0dc40d3f323f92d44d929ed3b/fixtures/field-notes.json"
+  },
+  "verified": true
+}

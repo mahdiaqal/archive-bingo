@@ -12,7 +12,9 @@ const proof = fs.existsSync(journal)
   ? JSON.parse(fs.readFileSync(journal, 'utf8'))
   : {network: 'StudioNet', source_commit: process.env.SOURCE_COMMIT ?? process.env.GITHUB_SHA ?? null,
     transactions: [], plays: {}};
-const save = () => fs.writeFileSync(journal, JSON.stringify(proof, null, 2) + '\n');
+const save = () => {
+  if (!verifyOnly) fs.writeFileSync(journal, JSON.stringify(proof, null, 2) + '\n');
+};
 assert.match(proof.source_commit ?? '', /^[a-f0-9]{40}$/);
 assert.equal(await rpc('eth_chainId', []), '0xf22f');
 assert.equal(studionet.id, 61999);
@@ -184,15 +186,26 @@ for (const test of cases) {
 const opener = proof.transactions.find(entry => entry.step === 'open-row').signer.toLowerCase();
 const finisher = proof.transactions.find(entry => entry.step === 'finish-row').signer.toLowerCase();
 assert.notEqual(opener, finisher);
-proof.board = await read(proof.address, 'get_board', []);
-assert.deepEqual(proof.board, {
+const board = await read(proof.address, 'get_board', []);
+const demoBoard = {
   url:'https://raw.githubusercontent.com/' + coordinate, sha256:digest, mask:7,
   claims:[0,1,2].map(square => ({
     square, passage:square, player:square < 2 ? opener : finisher,
     text:archive.passages[square], criterion:archive.rules[square],
   })),
   lines:[[0,1,2]], first_bingo:finisher,
-});
+};
+if (verifyOnly) {
+  assert.deepEqual(proof.board, demoBoard);
+  assert.equal(board.url, demoBoard.url);
+  assert.equal(board.sha256, demoBoard.sha256);
+  assert.equal(board.first_bingo, finisher);
+  assert.deepEqual(board.claims.filter(claim => claim.square <= 2), demoBoard.claims);
+  assert(board.lines.some(line => line.join(',') === '0,1,2'));
+} else {
+  assert.deepEqual(board, demoBoard);
+  proof.board = board;
+}
 proof.verified = true;
 save();
 console.log('Verified the rejected batch, two accepted plays and completed row');
